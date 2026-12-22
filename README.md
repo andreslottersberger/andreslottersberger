@@ -23,7 +23,7 @@ Mi recorrido une dos intereses: **entender cómo funciona el mundo y construir h
 | **GeoObservatory** | Observatorio de política internacional: perfiles de países, comparación de indicadores, seguimiento de conflictos y recursos académicos con fuentes identificadas. | [Sitio](https://geobservatory.site/) · [Caso de proyecto](docs/geoobservatory.md) |
 | **ZELQO** | Plataforma de gestión para gastronomía, clubes, emprendedores y distribución. Integra ventas, caja, stock, pedidos y herramientas propias de cada rubro. | [Sitio](https://zelqo.click/) · [Caso de proyecto](docs/zelqo.md) |
 | **Gasto de capital en salud en Argentina** | Análisis de datos del Banco Mundial con Excel, SQL y R. Comparación de 2019 y 2021, realizada junto a Estanislao Molinas. | [Datos, consulta y gráfico](https://github.com/andreslottersberger/gasto-capital-salud-argentina) |
-| **Plan de estudios RRII — UCSF** | Herramienta web para registrar materias, estados y notas, calcular el promedio y guardar el avance en el navegador. | [Código y documentación](https://github.com/andreslottersberger/Plan-de-estudios-ucsf) |
+| **Plan de estudios RRII — UCSF** | Herramienta web para registrar materias, estados y notas, calcular el promedio y guardar el avance en el navegador. | [Demo](https://andreslottersberger.github.io/Plan-de-estudios-ucsf/plancitodeestudio.html) · [Código](https://github.com/andreslottersberger/Plan-de-estudios-ucsf) |
 
 ## Qué puedo aportar
 
