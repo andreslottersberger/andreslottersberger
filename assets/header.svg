@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Andrés Lottersberger</title>
+<desc id="desc">Relaciones Internacionales, datos y proyectos digitales. Santa Fe, Argentina.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d30"/><stop offset="1" stop-color="#172f45"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#55d6c2"/><stop offset="1" stop-color="#6ebcff"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+<g fill="none" stroke="#78b9c6" opacity=".16" stroke-width="1.5">
+<circle cx="1055" cy="156" r="170"/><ellipse cx="1055" cy="156" rx="82" ry="170"/>
+<ellipse cx="1055" cy="156" rx="142" ry="170"/><ellipse cx="1055" cy="156" rx="170" ry="65"/>
+<path d="M885 156h340M914 63h282M914 249h282"/>
+</g>
+<rect x="54" y="54" width="64" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="54" y="101" fill="#6ee0d0" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="3">INVESTIGAR · CONECTAR · CONSTRUIR</text>
+<text x="51" y="169" fill="#f3f7fc" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="700">Andrés Lottersberger</text>
+<text x="54" y="215" fill="#c6d6e6" font-family="Arial,Helvetica,sans-serif" font-size="23">Relaciones Internacionales, datos y proyectos digitales</text>
+<text x="54" y="270" fill="#9fb5c9" font-family="Arial,Helvetica,sans-serif" font-size="16">SANTA FE, ARGENTINA</text>
+<circle cx="958" cy="156" r="5" fill="#55d6c2"/><circle cx="1100" cy="86" r="4" fill="#6ebcff"/>
+<path d="M958 156l142-70" fill="none" stroke="#55d6c2" opacity=".45" stroke-width="1.5"/>
+</svg>
